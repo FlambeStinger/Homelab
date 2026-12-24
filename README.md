@@ -9,7 +9,9 @@ With these objectives in mind, I'm excited to document and share my struggles an
 
 ## Overview
 The overall network will handle TCP/IP and RF network traffic. There will be three internal networks: Home, RF, and Servers. To mitigate against a network breach and strengthen network security, all three networks will be assigned to their own VLAN and subnet. The firewall will handle routing between the networks, control network access, block malicious domains and IPs, and provide VPN access.
+<br></br>
 
-## Table of Contents
+### Network Topology
+![Network Topology](Diagrams/Homelab_Network_Topology.png)
 
 ## References 
